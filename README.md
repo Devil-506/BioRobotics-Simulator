@@ -57,3 +57,19 @@ docker run --rm -p 127.0.0.1:8501:8501 medtech-dashboard
 ```
 
 Open http://127.0.0.1:8501. A manually triggered container smoke-test workflow is included. No public deployment is implied. See [security notes](SECURITY.md).
+
+
+## V4 — Robotics and control workbench
+
+Set a joint target → compare controllers → inspect robot geometry
+
+```mermaid
+flowchart LR
+    N0["Target and parameters"]
+    N1["PID or fuzzy controller"]
+    N2["Numerical joint dynamics"]
+    N3["Tracking and effort"]
+    N0 --> N1 --> N2 --> N3
+```
+
+Project-specific accent, native light/dark mode, interactive engineering evidence and JSON export. The [Browser demonstration workflow](https://github.com/Devil-506/BioRobotics-Simulator/actions/workflows/browser.yml) generates real desktop and mobile screenshots by executing the main demo. Download the application-screenshots artifact from a successful run. Browser smoke checks are not a full usability audit.
