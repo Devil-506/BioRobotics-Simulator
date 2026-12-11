@@ -73,3 +73,8 @@ flowchart LR
 ```
 
 Project-specific accent, native light/dark mode, interactive engineering evidence and JSON export. The [Browser demonstration workflow](https://github.com/Devil-506/BioRobotics-Simulator/actions/workflows/browser.yml) generates real desktop and mobile screenshots by executing the main demo. Download the application-screenshots artifact from a successful run. Browser smoke checks are not a full usability audit.
+
+
+## V5 — Damped least-squares trajectory tracking
+
+Adds analytical two-link Jacobian, damped inverse velocity kinematics, joint-speed limiting, circular Cartesian trajectory tracking and numerical derivative/singularity tests. Run python trajectory.py to reproduce tracking metrics. This is a distinct idealized kinematics experiment, not a physical robot benchmark.
