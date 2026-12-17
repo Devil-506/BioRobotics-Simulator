@@ -38,6 +38,10 @@ flowchart LR
 
 Two-link forward/inverse kinematics and separate scalar joint model q'' = u − 0.8 q' integrated by Euler. PID uses integral and torque clamping; fuzzy controller uses triangular memberships and nine-rule weighted average. Demonstration plots outputs/controller_comparison.png. No physical robot or medical safety validation.
 
+## Compare your run with the published results
+
+Open **Engineering evidence** to inspect the saved measurements. Select **Run extended validation** to calculate a fresh set under the same conditions. The table shows both runs and their signed differences. Select **Export measurements CSV** to save the comparison. Measurements may vary by machine and library version.
+
 ## Reproduce the validation
 
 Compare two controllers across four positive/negative setpoints and two integration steps, measuring tracking RMSE, final error, effort and 2% settling time (null if not reached). Test 81 kinematic round trips. Results describe an idealized numerical model, not a physical medical robot.
