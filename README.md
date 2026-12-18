@@ -58,6 +58,10 @@ The [saved report](docs/validation.json) comes from a local run with Python 3.12
 
 Adds analytical two-link Jacobian, damped inverse velocity kinematics, joint-speed limiting, circular Cartesian trajectory tracking and numerical derivative/singularity tests. Run python trajectory.py to reproduce tracking metrics. This is a distinct idealized kinematics experiment, not a physical robot benchmark.
 
+## Kinematic contract and numerical safety
+
+Inverse kinematics supports both elbow branches (`ik(x, y, elbow='up'|'down')`). Forward-kinematics round trips verify each solution against reachable Cartesian targets. Invalid link lengths, unreachable targets, non-finite coordinates and oversized simulations are rejected. Five additional regression tests passed in [CI](https://github.com/Devil-506/BioRobotics-Simulator/actions/runs/50277553630). This is a numerical two-link model, not a validated surgical robot controller.
+
 ## Scope and development
 
 This educational prototype was developed with AI assistance. It has no clinical validation and should never guide patient care or safety-critical decisions. See the [security notes](SECURITY.md).
